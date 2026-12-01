@@ -33,7 +33,7 @@ node project/step3_final/main.mjs
 | 2. `config.mjs` | `export default Object.freeze({ baseCurrency, currency })`; `import config from "./config.mjs"` | Налаштування запуску відокремлені від формул. Щоб показати ціну в євро, міняється лише конфіг |
 | 3. `exchange.mjs` | `export default function createExchange({ baseUrl })`; `import createExchange from "./exchange.mjs"` | Мережева робота окремо. Фабрика явно отримує `baseUrl`, тому можна створити два екземпляри для двох серверів. Заміна сервісу курсів не зачіпає `domain.mjs` |
 
-## Відмінності від CommonJS-версії з лекції
+## Відмінності від CommonJS-версії
 
 | CommonJS | ES-модулі |
 |---|---|
